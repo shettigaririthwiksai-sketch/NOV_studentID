@@ -1,0 +1,14 @@
+canonical_url,matching_labels,matching_key_or_path,limitation
+https://app.mercury.test/products?id=12,SQL review; Object authorization,query:id; query:id,Pattern match only; review does not prove a vulnerability or reachable behavior.
+https://app.mercury.test/products?id=13,SQL review; Object authorization,query:id; query:id,Pattern match only; review does not prove a vulnerability or reachable behavior.
+https://app.mercury.test/orders?order_id=501,Object authorization,query:order_id,Pattern match only; review does not prove a vulnerability or reachable behavior.
+https://app.mercury.test/preview?url=ASSET_A,Server side fetch review,query:url,Pattern match only; review does not prove a vulnerability or reachable behavior.
+https://app.mercury.test/login,Authentication,path:/login,Pattern match only; review does not prove a vulnerability or reachable behavior.
+https://app.mercury.test/password/reset,Authentication,path:/password/reset,Pattern match only; review does not prove a vulnerability or reachable behavior.
+https://api.mercury.test/v1/invoices?invoice_id=7001,Object authorization,query:invoice_id,Pattern match only; review does not prove a vulnerability or reachable behavior.
+https://app.mercury.test/legacy?id=2,SQL review; Object authorization,query:id; query:id,Pattern match only; review does not prove a vulnerability or reachable behavior.
+https://app.mercury.test/profile,Authentication,path:/profile,Pattern match only; review does not prove a vulnerability or reachable behavior.
+https://app.mercury.test/logout,Authentication,path:/logout,Pattern match only; review does not prove a vulnerability or reachable behavior.
+https://api.mercury.test/v1/invoices?invoice_id=7002,Object authorization,query:invoice_id,Pattern match only; review does not prove a vulnerability or reachable behavior.
+https://app.mercury.test/password/reset?token=REDACTED,Authentication,path:/password/reset; query:token,Pattern match only; review does not prove a vulnerability or reachable behavior.
+https://app.mercury.test/search?q=notebook,SQL review,query:q,Pattern match only; review does not prove a vulnerability or reachable behavior.

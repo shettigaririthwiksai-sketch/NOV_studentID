@@ -1,0 +1,7 @@
+case_id,expected_decision,actual_local_result,rejection_reason
+F01,allow,allow,all local metadata checks passed
+F02,deny,deny,scheme must be https
+F03,deny,deny,hostname is not the exact approved host
+F04,deny,deny,address class must be public
+F05,deny,deny,redirects are not allowed
+F06,deny,deny,port must be 443

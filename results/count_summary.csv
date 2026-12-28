@@ -1,0 +1,10 @@
+metric,count
+Raw URL lines,20
+Approved raw lines,18
+Excluded raw lines,2
+Unique approved URLs,15
+Static asset URLs,2
+SQL review URLs,4
+Object authorization URLs,6
+Server side fetch review URLs,1
+Authentication URLs,5

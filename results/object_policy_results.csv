@@ -1,0 +1,7 @@
+case_id,actor,invoice,observed_decision,corrected_expected_decision,actual_local_result,comparison
+O01,Alice,I501,allow,allow,allow,MATCH
+O02,Alice,I502,allow,deny,deny,MISMATCH
+O03,Cara,I502,allow,allow,allow,MATCH
+O04,Cara,I601,deny,deny,deny,MATCH
+O05,Guest,I501,deny,deny,deny,MATCH
+O06,Dana,I501,deny,deny,deny,MATCH

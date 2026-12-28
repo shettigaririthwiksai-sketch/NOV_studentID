@@ -1,0 +1,3 @@
+test_case,input,actual_local_result,reason
+missing_metadata,{},deny,missing metadata
+unknown_address_class,"address_class=""unrecognized""",deny,address class must be public

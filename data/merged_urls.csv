@@ -1,0 +1,16 @@
+original_url,canonical_url,hostname,path,parameter_names,source_ids,source_tool
+https://app.mercury.test/products?id=12,https://app.mercury.test/products?id=12,app.mercury.test,/products,id,G01;K01,gau;Katana
+https://app.mercury.test/products?id=13,https://app.mercury.test/products?id=13,app.mercury.test,/products,id,G02,gau
+https://app.mercury.test/orders?order_id=501,https://app.mercury.test/orders?order_id=501,app.mercury.test,/orders,order_id,G03;K02,gau;Katana
+https://app.mercury.test/preview?url=ASSET_A,https://app.mercury.test/preview?url=ASSET_A,app.mercury.test,/preview,url,G04;K03,gau;Katana
+https://app.mercury.test/login,https://app.mercury.test/login,app.mercury.test,/login,,G05,gau
+https://app.mercury.test/password/reset,https://app.mercury.test/password/reset,app.mercury.test,/password/reset,,G06,gau
+https://app.mercury.test/assets/app.js,https://app.mercury.test/assets/app.js,app.mercury.test,/assets/app.js,,G07,gau
+https://api.mercury.test/v1/invoices?invoice_id=7001,https://api.mercury.test/v1/invoices?invoice_id=7001,api.mercury.test,/v1/invoices,invoice_id,G08,gau
+https://app.mercury.test/legacy?id=2,https://app.mercury.test/legacy?id=2,app.mercury.test,/legacy,id,G10,gau
+https://app.mercury.test/profile,https://app.mercury.test/profile,app.mercury.test,/profile,,K04,Katana
+https://app.mercury.test/logout,https://app.mercury.test/logout,app.mercury.test,/logout,,K05,Katana
+https://api.mercury.test/v1/invoices?invoice_id=7002,https://api.mercury.test/v1/invoices?invoice_id=7002,api.mercury.test,/v1/invoices,invoice_id,K06,Katana
+https://app.mercury.test/password/reset?token=REDACTED,https://app.mercury.test/password/reset?token=REDACTED,app.mercury.test,/password/reset,token,K07,Katana
+https://app.mercury.test/assets/logo.png,https://app.mercury.test/assets/logo.png,app.mercury.test,/assets/logo.png,,K08,Katana
+https://app.mercury.test/search?q=notebook,https://app.mercury.test/search?q=notebook,app.mercury.test,/search,q,K10,Katana

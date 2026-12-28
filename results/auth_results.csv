@@ -1,0 +1,7 @@
+case_id,expected_state_change_or_decision,observed_behavior,actual_local_result,observation_meets_policy
+A01,Create fresh authenticated session S_NEW; invalidate S0,S0 remains authenticated,S_NEW created; S0 invalid,FAIL
+A02,Invalidate authenticated session S1 on server,S1 remains valid,S1 invalid,FAIL
+A03,Accept R1 for Alice at t10; mark used=true,Recovery accepted,Accepted; R1 used=true,PASS
+A04,Reject R1 because it was already used in A03; used=true,Recovery accepted again,Rejected; R1 remains used=true,FAIL
+A05,Reject R2 at t21 because expiry is t20; used=false,Recovery accepted,Rejected as expired; R2 remains used=false,FAIL
+A06,Return same generic HTTP 401 message for known and unknown accounts,Both return HTTP 401 with same generic message,Both return HTTP 401 with same generic message,PASS

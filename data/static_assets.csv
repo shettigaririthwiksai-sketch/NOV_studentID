@@ -1,0 +1,3 @@
+canonical_url,category_note
+https://app.mercury.test/assets/app.js,Static asset retained in separate inventory; not treated as a dynamic review route.
+https://app.mercury.test/assets/logo.png,Static asset retained in separate inventory; not treated as a dynamic review route.
